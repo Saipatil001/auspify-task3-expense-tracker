@@ -2,8 +2,7 @@
 
 A full-stack web app to track income and expenses, see financial reports, and keep each user's data private behind a login. Built as Task 3 of the Auspify Technologies Full Stack Development Internship.
 
-**Live demo:** <add your Vercel link>  
-**API:** <add your Render link>
+
 
 ## Features
 - Secure sign-up and login (passwords hashed with bcrypt, sessions via JWT)
